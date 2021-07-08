@@ -71,10 +71,10 @@ Microsoft GS Wavetable Synth  id=6 input=false  output=true   opened=false  inte
 
 playing GS wavetable
 
-* with big latency 
+* with big latency : 
 ./toChan1 "ATM SQ" "Microsoft GS Wavetable Synth"
 
-*with small latency=2 fixed velocity=100
+*with small latency=2 fixed velocity=100 : 
 $ ./toChan1 "ATM SQ" "Microsoft GS Wavetable Synth" 100 2
 
 * with loopMidi you can use Asio then latency is ok
