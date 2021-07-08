@@ -82,7 +82,7 @@ loopMIDI Port              id=7 input=false  output=true   opened=false  interf=
 * with big latency : 
 ./toChan1 "ATM SQ" "Microsoft GS Wavetable Synth"
 
-*with small latency=2 fixed velocity=100 : 
+* with small latency=2 fixed velocity=100 : 
 $ ./toChan1 "ATM SQ" "Microsoft GS Wavetable Synth" 100 2
 
 * with loopMidi you can use Asio then latency is ok
