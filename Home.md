@@ -52,3 +52,10 @@ then you are in business.
 
 portmidi.dll is on the same directory of portmidiFFI.sml because with cygwin
 I don't know how to load dll from foreign directory.
+
+And also you can compile your transformer
+
+$ polyc -o toChan1 modifier.sml
+
+$ ./toChan1
+
