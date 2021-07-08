@@ -49,4 +49,5 @@ now you can use rlwrap for line editing and history
 
 
 then you are in business.
-
+ portmidi.dll is on the same directory of portmidiFFI.sml because with cygwin
+I don't know how to load dll from foreign directory.
