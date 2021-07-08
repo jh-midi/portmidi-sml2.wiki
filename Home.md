@@ -70,8 +70,8 @@ MIDIIN2 (ATM SQ)           id=5 input=true   output=false  opened=false  interf=
 Microsoft GS Wavetable Synth  id=6 input=false  output=true   opened=false  interf=MMSystem
 
 
-usage : ./toChan1 <midi-input-name> <midi-output-name>
- [<velocity>:0=same as input] [<scan-latency-microseconds>:2000>]
+usage : ./toChan1 <midi-input-name> <midi-output-name> etc...
+
 
 playing GS wavetable
 
