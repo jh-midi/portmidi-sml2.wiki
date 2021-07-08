@@ -23,11 +23,11 @@ $ tar xvf polyml-5.8.2.tar.gz
 
 then
 
-$ cd polyml-5.8.2
-$ ./configure
-$ make
-$ make compiler
-$ make install
+* $ cd polyml-5.8.2
+* $ ./configure
+* $ make
+* make compiler
+* $ make install
 
 and verify
 
