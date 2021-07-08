@@ -57,5 +57,26 @@ And also you can compile your transformer
 
 $ polyc -o toChan1 modifier.sml
 
-$ ./toChan1
+$ ./toChan1.exe
+
+Microsoft MIDI Mapper      id=0 input=false  output=true   opened=false  interf=MMSystem
+TouchOSC Bridge            id=1 input=true   output=false  opened=false  interf=MMSystem
+loopMIDI Port              id=2 input=true   output=false  opened=false  interf=MMSystem
+diato                      id=3 input=true   output=false  opened=false  interf=MMSystem
+ATM SQ                     id=4 input=true   output=false  opened=false  interf=MMSystem
+MIDIIN2 (ATM SQ)           id=5 input=true   output=false  opened=false  interf=MMSystem
+Microsoft GS Wavetable Synth  id=6 input=false  output=true   opened=false  interf=MMSystem
+TouchOSC Bridge            id=7 input=false  output=true   opened=false  interf=MMSystem
+
+usage : ./toChan1 <midi-input-name> <midi-output-name> [<velocity>:0=same as input] [<scan-latency-microseconds>:2000>]
+
+playing GS wavetable
+
+* with big latency 
+./toChan1 "ATM SQ" "Microsoft GS Wavetable Synth"
+
+*with small latency=2 fixed velocity=100
+$ ./toChan1 "ATM SQ" "Microsoft GS Wavetable Synth" 100 2
+
+* with loopMidi you can use Asio then latency is ok
 
