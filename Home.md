@@ -31,15 +31,22 @@ then
 
 and verify
 
-* $ poly </br>
+* $ poly 
+
 Poly/ML 5.8.2 Release
+
 > "Hello!";
+
 val it = "Hello!": string
+
 > control-D quit polyML
+
 
 now you can use rlwrap for line editing and history
 
-$ rlwrap poly
+
+* $ rlwrap poly
+
 
 then you are in business.
 
