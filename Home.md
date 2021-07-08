@@ -31,7 +31,7 @@ then
 
 and verify
 
-* $ poly
+* $ poly </br>
 Poly/ML 5.8.2 Release
 > "Hello!";
 val it = "Hello!": string
