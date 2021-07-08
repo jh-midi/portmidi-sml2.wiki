@@ -16,7 +16,7 @@ WARNING : don't clone the repository it is not the stable version and don't comp
 
 https://github.com/polyml/polyml/archive/refs/tags/v5.8.2.tar.gz
 
-untar it using the cywin64 Terminal
+untar it using the **cywin64 Terminal**
 
 
 $ tar xvf polyml-5.8.2.tar.gz
@@ -26,7 +26,7 @@ then
 * $ cd polyml-5.8.2
 * $ ./configure
 * $ make
-* make compiler
+* $ make compiler
 * $ make install
 
 and verify
