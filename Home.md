@@ -69,7 +69,7 @@ MIDIIN2 (ATM SQ)           id=5 input=true   output=false  opened=false  interf=
 
 Microsoft GS Wavetable Synth  id=6 input=false  output=true   opened=false  interf=MMSystem
 
-playing GS wavetable
+**playing GS wavetable**
 
 * with big latency : 
 ./toChan1 "ATM SQ" "Microsoft GS Wavetable Synth"
