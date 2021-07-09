@@ -76,7 +76,7 @@ And run it :
 
 `usage : ./toChan1 <midi-input-name> <midi-output-name> [<velocity>:0=same as input] [<scan-latency-microseconds>:2000>]`
 
-**playing GS wavetable**
+**playing GS wavetable for test**
 
 * _with big latency :_\
 `$ ./toChan1 "ATM SQ" "Microsoft GS Wavetable Synth"`
@@ -86,7 +86,7 @@ And run it :
 
 **with [loopMidi](https://www.tobias-erichsen.de/software/loopmidi.html) you can use Asio then latency is ok**
 
-`$ ./toChan1 "ATM SQ" "loopMIDI Port" `
+`$ ./toChan1 "ATM SQ" "loopMIDI Port"`
 
 
 
