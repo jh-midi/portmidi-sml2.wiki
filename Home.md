@@ -27,7 +27,7 @@ then
 ` $ ./configure`\
 ` $ make`\
 ` $ make compiler`\
-` $ make install`\
+` $ make install`
 
 and verify
 
