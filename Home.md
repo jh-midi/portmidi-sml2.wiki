@@ -7,6 +7,7 @@ download setup-x86_64.exe from https://cygwin.com/install.html
 run it
 
 select View >Full
+
 Install the packages cygwin-devel, git, make, gcc-core, gcc-g++ and rlwrap
 
 WARNING :  don't choose mingwin64 ; this compiler don't work well for compiling PolyML on cygwin
