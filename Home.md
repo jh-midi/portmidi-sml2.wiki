@@ -54,7 +54,7 @@ then you are in business.
 
 ## $ chmod +777 libs/portmidi.dll
 
-And also you can compile your transformer
+And then you can compile your transformer
 
 $ polyc -o toChan1 modifier.sml
 
