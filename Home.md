@@ -50,8 +50,9 @@ now you can use rlwrap for line editing and history
 
 then you are in business.
 
-portmidi.dll is on the same directory of portmidiFFI.sml because with cygwin
-I don't know how to load dll from foreign directory.
+# before using portmidi you have to set portmidi.dll executable
+
+$ chmod +777 libs/portmidi.dll
 
 And also you can compile your transformer
 
