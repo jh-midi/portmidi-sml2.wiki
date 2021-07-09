@@ -11,10 +11,9 @@ select View >Full
 * Install the packages cygwin-devel, git, make, gcc-core, gcc-g++ and rlwrap\
 WARNING :  don't choose mingwin64 ; this compiler don't work well for compiling PolyML on cygwin
 
-* download the PolyML release src from git [latest stable](https://github.com/polyml/polyml/releases) :\
+* download the PolyML release src from git [latest release](https://github.com/polyml/polyml/releases) :\
 WARNING : don't clone the repository it is not the stable version and don't compile on windows.\
-here I use : 
-https://github.com/polyml/polyml/archive/refs/tags/v5.8.2.tar.gz
+here I use v5.8.2.tar.gz
 
 untar it using the **cywin64 Terminal**
 
