@@ -50,7 +50,7 @@ note : you can use rlwrap for line editing and history
 
 then you are in business.
 
-## information for portmidi : \
+## information for portmidi : 
 
 `$ git clone https://github.com/jh-midi/portmidi-sml.git`\
 `$ cd portmidi-sml`
