@@ -74,7 +74,7 @@ And run it :
    TouchOSC Bridge            id=6 input=false  output=true   opened=false  interf=MMSystem\
    loopMIDI Port              id=7 input=false  output=true   opened=false  interf=MMSystem\
 
-`usage : ./a <midi-input-name> <midi-output-name> [<velocity>:0=same as input] [<scan-latency-microseconds>:2000>]`
+`usage : ./toChan1 <midi-input-name> <midi-output-name> [<velocity>:0=same as input] [<scan-latency-microseconds>:2000>]`
 
 **playing GS wavetable**
 
