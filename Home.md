@@ -56,13 +56,13 @@ then you are in business.
 `$ cd portmidi-sml`
 ### before using portmidi you have to set portmidi.dll executable
 
-## $ chmod +777 libs/portmidi.dll
+## `$ chmod +777 libs/portmidi.dll`
 
 And then you can compile your transformer
 
 `$ polyc -o toChan1 modifier.sml`
 
-$ ./toChan1.exe
+`$ ./toChan1.exe`
 
    Microsoft MIDI Mapper      id=0 input=false  output=true   opened=false  interf=MMSystem\
    TouchOSC Bridge            id=1 input=true   output=false  opened=false  interf=MMSystem\
