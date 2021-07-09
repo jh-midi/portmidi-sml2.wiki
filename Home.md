@@ -85,7 +85,7 @@ And run it :
 * _with small latency=2 fixed velocity=100 :_\
 `$ ./toChan1 "ATM SQ" "Microsoft GS Wavetable Synth" 100 2`
 
-**with loopMidi you can use Asio then latency is ok**
+**with [loopMidi](https://www.tobias-erichsen.de/software/loopmidi.html) you can use Asio then latency is ok**
 
 `$ ./toChan1 "ATM SQ" "loopMIDI Port" `
 
