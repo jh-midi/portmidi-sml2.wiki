@@ -23,11 +23,11 @@ $ tar xvf polyml-5.8.2.tar.gz
 
 then
 
- $ cd polyml-5.8.2\
- $ ./configure\
- $ make\
- $ make compiler\
- $ make install
+` $ cd polyml-5.8.2`
+` $ ./configure`
+` $ make`
+` $ make compiler`
+` $ make install`
 
 and verify
 
@@ -50,7 +50,7 @@ note : you can use rlwrap for line editing and history
 
 then you are in business.
 
-## information for portmidi : 
+## information for portmidi : \
 
 `$ git clone https://github.com/jh-midi/portmidi-sml.git`\
 `$ cd portmidi-sml`
@@ -85,7 +85,7 @@ $ ./toChan1.exe
 
 **with loopMidi you can use Asio then latency is ok**
 
-$  ./toChan1 "ATM SQ" "loopMIDI Port" 
+`$ ./toChan1 "ATM SQ" "loopMIDI Port" `
 
 
 
